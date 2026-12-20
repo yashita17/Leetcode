@@ -21,7 +21,7 @@ class Solution(object):
                     ways[nei] = ways[node]
                     heapq.heappush(pq, [new_d, nei])
                 elif new_d == dist[nei]:
-                    ways[nei] = (ways[nei] + ways[node])%MOD
+                    ways[nei] = ways[nei] + ways[node]
         return ways[n-1]%MOD
                 
 
